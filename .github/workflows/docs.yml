@@ -39,7 +39,7 @@ jobs:
         run: mdbook build docs --dest-dir /tmp/srb-docs
       - name: Upload artifact
         if: ${{ github.event_name != 'pull_request' && github.repository == 'AndrejOrsula/space_robotics_bench' && github.ref == 'refs/heads/main' }}
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with:
           path: /tmp/srb-docs
 
